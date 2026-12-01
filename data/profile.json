@@ -52,7 +52,7 @@
           "value": "65.4%",
           "tag": "@ 95% Precision",
           "accent": "teal",
-          "label": "Fault codes classified automatically on a 185-code evaluation, up from 47% at the same precision."
+          "label": "Share of 185 test fault codes classified automatically by Jev at 95% precision, up from 47% with the TF-IDF baseline."
         },
         {
           "value": "+12%",
@@ -113,7 +113,7 @@
           "value": "65,4 %",
           "tag": "@ 95 % Précision",
           "accent": "teal",
-          "label": "Codes classés automatiquement sur un test de 185 codes, contre 47 % auparavant à précision égale."
+          "label": "Part des 185 codes de test classés automatiquement par Jev à 95 % de précision, contre 47 % avec le modèle TF-IDF."
         },
         {
           "value": "+12 %",
