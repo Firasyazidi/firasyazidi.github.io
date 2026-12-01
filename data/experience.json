@@ -4,34 +4,34 @@
       "company": "Hiboo",
       "location": "Paris, France",
       "period": { "en": "Jun 2026 – Dec 2026", "fr": "Juin 2026 – Déc. 2026" },
-      "role": { "en": "AI Engineer Intern", "fr": "AI Engineer Intern" },
+      "role": { "en": "Fullstack AI & Data Platform Intern", "fr": "Stagiaire en développement fullstack IA et plateformes de données" },
       "summary": {
-        "en": "Equipment Data Platform (EDP) centralizing multi-OEM telematics data for industrial & construction fleets. Audited 67.6M fault-code occurrences across 12 months with Python, SQL, Polars, and Databricks. Built Fault Code Insights in Notion, annotated 1,069 codes across 56 sources, and raised macro F1 from 0.678 to 0.734 combining TF-IDF + BERT embeddings (MLflow). Achieved 65.4% Automation Rate at 95% precision (Alert Score 0.847) and deployed an end-to-end Databricks pilot with low-confidence human review routing.",
-        "fr": "Plateforme SaaS de données d’équipements (EDP) centralisant la télématique multi-constructeurs des flottes industrielles et BTP. Audité 67,6 M d’occurrences de codes de panne sur 12 mois avec Python, SQL, Polars et Databricks. Créé Fault Code Insights dans Notion, annoté 1 069 codes de 56 sources et porté le macro F1 de 0,678 à 0,734 en combinant TF-IDF + embeddings BERT (MLflow). Atteint 65,4 % d’Automation Rate à 95 % de précision (Alert Score 0,847) et déployé un pilote Databricks avec routage vers revue humaine."
+        "en": "I built Fault Code Insights so product and engineering teams could compare 56 fleet data sources, explore them with SQL and see which machines reported each fault. The React, TypeScript and FastAPI workspace drew on an audit of 67.6 million fault-code occurrences. I labeled 1,069 codes and compared three classifiers in MLflow. Combining TF-IDF and BERT raised macro F1 from 0.678 to 0.734. On 185 test codes, a classifier backed by an LLM that could consult manufacturers’ manuals raised automation from 47% to 65.4% at 95% precision. Databricks logged decisions and routed uncertain cases for human review.",
+        "fr": "J’ai développé Fault Code Insights pour que les équipes produit et ingénierie puissent comparer 56 sources de télématique, les explorer en SQL et identifier les machines touchées par chaque panne. Cet outil en React, TypeScript et FastAPI s’appuie sur l’audit de 67,6 millions d’occurrences de codes de panne. J’ai annoté 1 069 codes et comparé trois classifieurs dans MLflow. Combiner TF-IDF et BERT a porté le score F1 macro de 0,678 à 0,734. Sur 185 codes de test, associer le classifieur à un LLM capable de consulter les manuels constructeurs a porté l’automatisation de 47 % à 65,4 % à 95 % de précision. Databricks assurait la traçabilité des décisions et orientait les cas incertains vers une revue humaine."
       },
-      "tags": ["Python", "Databricks", "Polars", "SQL", "BERT", "MLflow"]
+      "tags": ["React", "TypeScript", "FastAPI", "SQL", "Spark", "Databricks", "MLflow", "RAG"]
     },
     {
       "company": "Tunisie Telecom",
       "location": "Tunis, Tunisia",
       "period": { "en": "Apr 2025 – Aug 2025", "fr": "Avr. 2025 – Août 2025" },
-      "role": { "en": "Machine Learning Engineer Intern", "fr": "Machine Learning Engineer Intern" },
+      "role": { "en": "MLOps & AI Engineer Intern", "fr": "Stagiaire en ingénierie MLOps et IA" },
       "summary": {
-        "en": "Tunisia's incumbent telecommunications operator (mobile, fixed-line, fiber broadband, and enterprise cloud). Built a modular Python ML pipeline predicting whether customers would recharge their mobile plan next month (data validation, feature engineering, training, inference). Selected XGBoost across 25 configurations per model (85% accuracy, 87% recall, 0.86 F1) with MLflow tracking, measured a +12% conversion lift in A/B testing, and delivered Power BI dashboards.",
-        "fr": "Opérateur historique de télécommunications en Tunisie (mobile, fixe, fibre et solutions cloud entreprises). Construit un pipeline Python modulaire prédisant si un client allait recharger son forfait le mois suivant (validation, feature engineering, entraînement, inférence). Retenu XGBoost sur 25 configurations par modèle (85 % accuracy, 87 % recall, F1 0,86) avec MLflow, mesuré +12 % de conversion en test A/B et livré des tableaux de bord Power BI."
+        "en": "I used mobile top-up histories to predict which customers would recharge and selected XGBoost (F1 of 0.86) after comparing three models. I paired it with an LLM assistant that checked offer eligibility. Across 500 test cases, it issued no invalid promotions. I automated data validation, scheduled retraining, drift monitoring and deployment with Python, MLflow, Docker and CI/CD. A live A/B test measured a 12% conversion lift over the previous model. Business teams could track recharges, conversion and return on investment in ECharts and Power BI.",
+        "fr": "J’ai utilisé les historiques de recharge mobile pour prédire quels clients rechargeraient leur forfait. Après avoir comparé trois modèles, j’ai retenu XGBoost (F1 de 0,86) et l’ai relié à un assistant LLM qui vérifiait l’éligibilité aux offres. Sur 500 cas de test, il n’a proposé aucune promotion invalide. Avec Python, MLflow, Docker et la CI/CD, j’ai automatisé la validation des données, le réentraînement planifié, le suivi de la dérive et le déploiement. Un test A/B en ligne a mesuré un gain de conversion de 12 % par rapport au modèle précédent. Les équipes métier suivaient les recharges, la conversion et le retour sur investissement dans ECharts et Power BI."
       },
-      "tags": ["Python", "XGBoost", "MLflow", "Scikit-learn", "A/B Testing", "Power BI"]
+      "tags": ["Python", "XGBoost", "MLflow", "Docker", "CI/CD", "ECharts", "Power BI"]
     },
     {
       "company": "YSSM Tech",
       "location": "Chevilly-Larue, France",
       "period": { "en": "Jun 2024 – Aug 2024", "fr": "Juin 2024 – Août 2024" },
-      "role": { "en": "Machine Learning Engineer Intern", "fr": "Machine Learning Engineer Intern" },
+      "role": { "en": "Fullstack Software & ML Engineer Intern", "fr": "Stagiaire en développement logiciel fullstack et machine learning" },
       "summary": {
-        "en": "Consulting and e-commerce solutions company. Developed an e-commerce CRM backend (Python, Django, PostgreSQL) and trained an XGBoost scoring model (90% accuracy, 82% recall, 0.85 F1). Exposed real-time predictions via a containerized Docker REST API with unit and integration tests, driving a +10% conversion lift in A/B testing.",
-        "fr": "Société de conseil et solutions e-commerce. Développé le backend d’un CRM e-commerce (Python, Django, PostgreSQL) et entraîné un modèle de scoring XGBoost (90 % accuracy, 82 % recall, F1 0,85). Intégré le score en temps réel via API REST conteneurisée avec Docker et tests unitaires/d’intégration, mesurant +10 % de conversion en test A/B."
+        "en": "I built an e-commerce CRM where teams could share customer views and follow live KPIs in React. The Django backend combined transactional data in PostgreSQL with semantic search through pgvector. I served XGBoost customer scores (F1 of 0.85) through a Dockerized REST API with unit and integration tests and a fallback for timeouts. The API’s p95 latency was under 1.2 seconds. An A/B test measured a 10% conversion lift, and Power BI dashboards let the team track customer KPIs.",
+        "fr": "J’ai développé un CRM e-commerce qui permettait aux équipes de partager des vues client et de suivre leurs indicateurs en temps réel dans React. Le backend Django associait les données transactionnelles de PostgreSQL à une recherche sémantique avec pgvector. Une API REST sous Docker servait les scores clients de XGBoost (F1 de 0,85), avec des tests unitaires et d’intégration et une réponse de secours en cas de dépassement de délai. Sa latence au 95ᵉ percentile était inférieure à 1,2 seconde. Un test A/B a mesuré un gain de conversion de 10 %, suivi dans Power BI."
       },
-      "tags": ["Python", "Django", "PostgreSQL", "XGBoost", "REST API", "Docker"]
+      "tags": ["React", "Django", "PostgreSQL", "pgvector", "XGBoost", "Docker", "pytest", "Power BI"]
     }
   ],
   "education": [

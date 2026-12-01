@@ -10,7 +10,7 @@
     "en": {
       "availability": "Looking for a Full-Time Job · Dec 2026 · Paris · Luxembourg · Ireland",
       "role": "Applied AI, ML, MLOps & LLMOps Engineer",
-      "bio": "I engineer end-to-end ML, MLOps & LLMOps systems — from Databricks/MLflow pipelines, NLP & XGBoost modeling, and A/B testing to LLM agents, automated evaluation, and drift guardrails built for production.",
+      "bio": "I build software that puts machine learning in people’s hands. At Hiboo, I built a workspace for exploring equipment faults. At Tunisie Telecom and YSSM Tech, I developed models and interfaces for mobile offers and customer scoring.",
       "nav": {
         "impact": "01 · Impact",
         "experience": "02 · Experience",
@@ -46,32 +46,32 @@
           "value": "67.6M",
           "tag": "Databricks",
           "accent": "emerald",
-          "label": "Industrial fault-code rows audited over 12 months with Python, SQL & Polars (Hiboo)."
+          "label": "Equipment fault-code occurrences audited for Hiboo’s interactive Fault Code Insights workspace."
         },
         {
           "value": "65.4%",
           "tag": "@ 95% Precision",
           "accent": "teal",
-          "label": "Automation Rate achieved on 185 test fault codes (Alert Score 0.847 vs. 47% baseline)."
+          "label": "Fault codes classified automatically on a 185-code evaluation, up from 47% at the same precision."
         },
         {
           "value": "+12%",
           "tag": "A/B Tested",
           "accent": "emerald",
-          "label": "Measured conversion lift at Tunisie Telecom via modular XGBoost & MLflow pipeline."
+          "label": "Conversion lift over the previous model in a live A/B test of mobile recharge offers at Tunisie Telecom."
         },
         {
           "value": "+10%",
           "tag": "Docker API",
           "accent": "teal",
-          "label": "E-commerce CRM conversion lift at YSSM Tech (Django, PostgreSQL, REST API & tests)."
+          "label": "Conversion lift measured in an A/B test of YSSM Tech’s e-commerce CRM with real-time customer scoring."
         }
       ]
     },
     "fr": {
       "availability": "En recherche d’un poste temps plein · Déc. 2026 · Paris · Luxembourg · Irlande",
       "role": "Ingénieur IA Appliquée, ML, MLOps & LLMOps",
-      "bio": "Je conçois des systèmes ML, MLOps & LLMOps de bout en bout — pipelines Databricks/MLflow, modélisation NLP & XGBoost, tests A/B, agents LLM, évaluation automatisée et garde-fous de drift prêts pour la production.",
+      "bio": "Je développe des outils qui rendent les modèles de machine learning utilisables au quotidien. Chez Hiboo, j’ai créé un espace d’exploration des pannes d’équipements. Chez Tunisie Telecom et YSSM Tech, j’ai développé des modèles et des interfaces pour les offres mobiles et le scoring client.",
       "nav": {
         "impact": "01 · Impact",
         "experience": "02 · Expérience",
@@ -107,25 +107,25 @@
           "value": "67,6 M",
           "tag": "Databricks",
           "accent": "emerald",
-          "label": "Occurrences de codes de panne auditées sur 12 mois avec Python, SQL & Polars (Hiboo)."
+          "label": "Occurrences de codes de panne auditées pour l’outil d’exploration Fault Code Insights chez Hiboo."
         },
         {
           "value": "65,4 %",
           "tag": "@ 95 % Précision",
           "accent": "teal",
-          "label": "Automation Rate atteint sur 185 codes de test (Alert Score 0,847 vs 47 % baseline)."
+          "label": "Codes classés automatiquement sur un test de 185 codes, contre 47 % auparavant à précision égale."
         },
         {
           "value": "+12 %",
           "tag": "Test A/B",
           "accent": "emerald",
-          "label": "Hausse de conversion mesurée chez Tunisie Telecom via pipeline XGBoost & MLflow."
+          "label": "Gain de conversion par rapport au modèle précédent lors d’un test A/B en ligne sur les offres de recharge chez Tunisie Telecom."
         },
         {
           "value": "+10 %",
           "tag": "API Docker",
           "accent": "teal",
-          "label": "Hausse de conversion sur CRM e-commerce chez YSSM Tech (Django, PostgreSQL, Docker)."
+          "label": "Gain de conversion mesuré en test A/B sur le CRM e-commerce de YSSM Tech, qui calcule les scores clients en temps réel."
         }
       ]
     }
